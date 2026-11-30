@@ -1,0 +1,39 @@
+{
+  "name": "maoma-sts2",
+  "version": "1.0.0",
+  "description": "MAOMA-STS2 — a community Windows launcher for Slay the Spire 2",
+  "main": "./out/main/index.js",
+  "author": "MiaoNest",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "test": "vitest run",
+    "dist": "electron-vite build && electron-builder --publish never"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "lzma-purejs": "^0.9.3",
+    "motion": "^12.38.0",
+    "node-unrar-js": "^2.0.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "yauzl": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/yauzl": "^3.4.0",
+    "@types/yazl": "^3.3.1",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.8.1",
+    "electron-vite": "^6.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0",
+    "yazl": "^3.3.1"
+  }
+}
