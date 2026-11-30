@@ -3,13 +3,13 @@
   "channel": "stable",
   "publishedAt": "2026-11-30T00:00:00Z",
   "minSupported": "1.0.0",
-  "notes": "首个公开版本。\n\n- 导入本地游戏（exe / zip / rar），自动解压并登记实例\n- 多版本并存与一键切换启动\n- 删除实例保留 mods、存档与游玩时长\n- 存档同步、全解锁、模组同步\n- 版本信息列表与启动器自更新提示",
+  "notes": "首个公开版本。\n\n- 游戏本体下载与解压安装，自动测速选择可用线路\n- 导入本地游戏（exe / zip / rar），多版本并存与一键切换\n- 删除实例保留 mods、存档与游玩时长\n- 存档同步、全解锁、模组同步\n- 版本信息列表与启动器自更新提示",
   "notesUrl": "https://github.com/MiaoNest/MAOMA-STS2/releases/tag/v1.0.0",
   "downloads": {
     "win-x64": {
       "url": "https://github.com/MiaoNest/MAOMA-STS2/releases/download/v1.0.0/MAOMA-STS2.Setup.1.0.0.exe",
-      "size": 125842398,
-      "sha256": "92440874511b31be80ab3446f83e0f40edffb50b64c09c5d770aee2ffe208798"
+      "size": 125855061,
+      "sha256": "4466972803d09f63f7e7b37e9c548b44eea5eadcdcf50c821ea690fbcc71fc7f"
     }
   },
   "force": false
