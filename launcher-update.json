@@ -8,8 +8,8 @@
   "downloads": {
     "win-x64": {
       "url": "https://github.com/MiaoNest/MAOMA-STS2/releases/download/v1.0.0/MAOMA-STS2.Setup.1.0.0.exe",
-      "size": 125855120,
-      "sha256": "d72cf2eded0c837535ae8160832e8827e36b8f5ce876c4fd8d8e7e27e6ed2741"
+      "size": 125855726,
+      "sha256": "df88af5935a4cb4f01a3269b9516ac4aea053db85bb620fd9b422b09b8d9c520"
     }
   },
   "force": false

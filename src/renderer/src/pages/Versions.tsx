@@ -13,6 +13,17 @@ const channelLabel = (channel: string): string =>
 const displayVersion = (value: string): string => `v${value.replace(/^v/i, '')}`
 const versionKey = (value: string): string => value.replace(/^v/i, '').toLowerCase()
 
+/** 版本号按数字段比较，用来判断同渠道里哪一版最新 */
+const compareVersion = (a: string, b: string): number => {
+  const pa = a.replace(/^v/i, '').split(/[.-]/).map((part) => Number(part) || 0)
+  const pb = b.replace(/^v/i, '').split(/[.-]/).map((part) => Number(part) || 0)
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const diff = (pa[i] ?? 0) - (pb[i] ?? 0)
+    if (diff !== 0) return diff
+  }
+  return 0
+}
+
 const GROUPS: { key: string; label: string; tone: 'accent' | 'success' | 'neutral' }[] = [
   { key: 'public', label: '正式版', tone: 'success' },
   { key: 'public-beta', label: '测试版', tone: 'accent' },
@@ -45,6 +56,15 @@ export default function VersionsPage({ state }: PageProps) {
     const key = versionKey(version)
     return state.instances.find((entry) => versionKey(entry.version) === key)
   }
+
+  // 每个渠道只有最新一版归入「正式版 / 测试版」，更早的同渠道版本并入历史版本
+  const newestByChannel = new Map<string, string>()
+  for (const item of versions ?? []) {
+    const best = newestByChannel.get(item.channel)
+    if (!best || compareVersion(item.version, best) > 0) newestByChannel.set(item.channel, item.version)
+  }
+  const groupOf = (item: RemoteVersion): string =>
+    item.channel === 'history' || newestByChannel.get(item.channel) === item.version ? item.channel : 'history'
 
   return (
     <div className="page">
@@ -90,7 +110,7 @@ export default function VersionsPage({ state }: PageProps) {
         <Empty title="没有获取到版本列表" hint="请检查网络后点击刷新" />
       ) : (
         GROUPS.map((group) => {
-          const all = versions.filter((item) => item.channel === group.key)
+          const all = versions.filter((item) => groupOf(item) === group.key)
           if (all.length === 0) return null
           const totalPages = Math.max(1, Math.ceil(all.length / HISTORY_PAGE_SIZE))
           const page = Math.min(historyPage, totalPages)
