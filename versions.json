@@ -1,5 +1,12 @@
 [
   {
+    "version": "v0.115.0",
+    "channel": "public-beta",
+    "date": "2026-12-11",
+    "title": "公开测试版",
+    "description": "优先匹配 public-beta 工坊内容，适合希望体验新特性的玩家。"
+  },
+  {
     "version": "v0.114.0",
     "channel": "public-beta",
     "date": "2026-11-25",

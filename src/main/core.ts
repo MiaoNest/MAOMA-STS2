@@ -16,6 +16,13 @@ export const STS2_VERSION_URL = `${MAOZHAN_RAW}/sts2version.json`
 export const STS2_DATES_URL = `${MAOZHAN_RAW}/sts2-dates.json`
 export const FALLBACK_VERSIONS: RemoteVersion[] = [
   {
+    version: 'v0.115.0',
+    channel: 'public-beta',
+    date: '2026-12-11',
+    title: '公开测试版',
+    description: '抢先体验最新特性，可能存在不稳定因素。'
+  },
+  {
     version: 'v0.114.0',
     channel: 'public-beta',
     date: '2026-11-25',
