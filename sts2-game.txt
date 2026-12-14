@@ -1,0 +1,5 @@
+# 本体线路表：每行一条，启动器会并行测速并选择可用线路
+# 支持注释行（# 或 // 开头），空行忽略
+https://qfile.qq.com/q/LpCYf1LmAU
+https://qfile.qq.com/q/D0Qj4Ok3Pq
+https://qfile.qq.com/q/QtCW5z8bYW
