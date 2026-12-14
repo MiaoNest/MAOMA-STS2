@@ -1,6 +1,6 @@
 {
   "name": "maoma-sts2",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MAOMA-STS2 — a community Windows launcher for Slay the Spire 2",
   "main": "./out/main/index.js",
   "author": "MiaoNest",
